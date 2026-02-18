@@ -2,3 +2,5 @@
 
 #additation fuction
 x=a+b
+
+#substration function
